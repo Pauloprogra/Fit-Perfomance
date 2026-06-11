@@ -1,0 +1,2544 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Fit Performance | Evolução, Disciplina e Performance Física</title>
+  <meta name="description" content="Transforme seu corpo e aumente sua performance com planos de treino sob medida, acompanhamento de personal trainer de alto padrão e resultados comprovados. Comece hoje mesmo.">
+  <meta name="keywords" content="academia premium, personal trainer, musculação, perda de peso, definição corporal, coach fitness, fit performance, treino personalizado">
+  <meta name="author" content="Fit Performance">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fitperformance.example.com/">
+  <meta property="og:title" content="Fit Performance | Evolução, Disciplina e Performance Física">
+  <meta property="og:description" content="Alcance sua melhor versão com treinos personalizados, acompanhamento profissional e resultados reais. Fale conosco agora!">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop">
+
+  <!-- Local SEO Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Fit Performance",
+    "image": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop",
+    "description": "Treinos personalizados, acompanhamento profissional e resultados reais para quem deseja saúde, estética e alta performance.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Paulista, 1500",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "postalCode": "01311-200",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-23.561414",
+      "longitude": "-46.655881"
+    },
+    "url": "https://fitperformance.example.com",
+    "telephone": "+5511999999999",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "06:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts - Outfit & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* VARIABLES & RESET */
+    :root {
+      --bg-primary: #0A0A0A;
+      --bg-secondary: #111827;
+      --bg-card: #1F2937;
+      --text-primary: #FFFFFF;
+      --text-secondary: #D1D5DB;
+      --color-primary: #22C55E;
+      --color-secondary: #3B82F6;
+      --color-highlight: #FACC15;
+      
+      --font-display: 'Outfit', sans-serif;
+      --font-sans: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      
+      --transition-fast: 0.2s ease;
+      --transition-normal: 0.3s ease;
+      --transition-slow: 0.5s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      outline: none;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* SCROLLBAR */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-primary);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--bg-card);
+      border-radius: 5px;
+      border: 2px solid var(--bg-primary);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--color-primary);
+    }
+
+    /* TYPOGRAPHY HELPER */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      color: var(--text-secondary);
+    }
+
+    /* CONTAINER */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* GRADIENTS & UTILITIES */
+    .text-glow {
+      text-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    }
+    
+    .bg-gradient-green {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #15803d 100%);
+    }
+
+    .bg-gradient-dark {
+      background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .bg-gradient-premium {
+      background: linear-gradient(135deg, #111827 0%, #1e1b4b 100%);
+    }
+
+    .text-gradient {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #60a5fa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* INTERACTION & HOVER ADVANCED */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 2rem;
+      border-radius: 50px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all var(--transition-normal);
+      border: none;
+      font-size: 1rem;
+    }
+
+    .btn-primary {
+      background-color: var(--color-primary);
+      color: var(--bg-primary);
+      box-shadow: 0 4px 20px rgba(34, 197, 94, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 6px 25px rgba(34, 197, 94, 0.6);
+      background-color: #4ade80;
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-primary);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(5px);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px) scale(1.02);
+      background-color: rgba(255, 255, 255, 0.15);
+      border-color: var(--color-secondary);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--color-primary);
+      color: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--color-primary);
+      color: var(--bg-primary);
+      transform: translateY(-3px);
+      box-shadow: 0 4px 20px rgba(34, 197, 94, 0.3);
+    }
+
+    /* ANIMATIONS */
+    @keyframes pulse-whatsapp {
+      0% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(34, 197, 94, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+      }
+    }
+
+    @keyframes shine {
+      100% {
+        left: 125%;
+      }
+    }
+
+    /* FADE IN ON SCROLL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* FLOATING WHATSAPP BUTTON */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background-color: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      z-index: 999;
+      cursor: pointer;
+      animation: pulse-whatsapp 2s infinite;
+      transition: transform var(--transition-fast);
+      text-decoration: none;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    /* FLOATING GO TOP BUTTON */
+    .gotop-float {
+      position: fixed;
+      bottom: 2.5rem;
+      left: 2rem;
+      background-color: rgba(31, 41, 55, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all var(--transition-normal);
+      cursor: pointer;
+    }
+
+    .gotop-float.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .gotop-float:hover {
+      background-color: var(--color-primary);
+      color: var(--bg-primary);
+      border-color: var(--color-primary);
+    }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all var(--transition-normal);
+      padding: 1.5rem 0;
+      background: transparent;
+    }
+
+    header.sticky {
+      padding: 1rem 0;
+      background-color: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    header .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      color: var(--color-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links li a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color var(--transition-fast);
+      position: relative;
+    }
+
+    .nav-links li a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -4px;
+      left: 0;
+      background-color: var(--color-primary);
+      transition: width var(--transition-fast);
+    }
+
+    .nav-links li a:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      color: var(--text-primary);
+      z-index: 1001;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 25px;
+      height: 3px;
+      background-color: currentColor;
+      border-radius: 3px;
+      transition: transform var(--transition-fast), opacity var(--transition-fast);
+    }
+
+    /* BURGER MENU ACTIONS */
+    .menu-toggle.open span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+    .menu-toggle.open span:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle.open span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 100px;
+      overflow: hidden;
+      background: radial-gradient(circle at 60% 40%, rgba(34, 197, 94, 0.12) 0%, rgba(10, 10, 10, 1) 70%),
+                  url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(10, 10, 10, 0.6) 0%, rgba(10, 10, 10, 0.95) 100%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 700px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: rgba(34, 197, 94, 0.15);
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      color: var(--color-primary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--color-primary);
+      text-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    /* HERO METRICS */
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 1.50rem;
+    }
+
+    .metric-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .metric-number {
+      font-family: var(--font-mono);
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-top: 0.25rem;
+    }
+
+    /* SECTION FORMAT */
+    section {
+      padding: 8rem 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 4.5rem auto;
+    }
+
+    .section-subtitle {
+      color: var(--color-primary);
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.1em;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      line-height: 1.2;
+    }
+
+    /* SOBRE SECTION */
+    .about-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+
+    .about-card {
+      background-color: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      padding: 2.5rem 2rem;
+      border-radius: 16px;
+      transition: all var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-card::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+      top: 0;
+      left: -100%;
+      transition: left var(--transition-normal);
+    }
+
+    .about-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(34, 197, 94, 0.2);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .about-card:hover::after {
+      left: 0;
+    }
+
+    .about-icon {
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      color: var(--color-primary);
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .about-card p {
+      font-size: 0.95rem;
+    }
+
+    /* PLANOS */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+      align-items: stretch;
+    }
+
+    .pricing-card {
+      background-color: var(--bg-card);
+      border: 2px solid rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 3.5rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      transition: all var(--transition-normal);
+      position: relative;
+    }
+
+    .pricing-card.premium {
+      border-color: var(--color-primary);
+      box-shadow: 0 15px 40px rgba(34, 197, 94, 0.1);
+      transform: scale(1.03);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: linear-gradient(135deg, var(--color-primary), #15803d);
+      color: var(--bg-primary);
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.85rem;
+      border-radius: 30px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-family: var(--font-display);
+    }
+
+    .pricing-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .pricing-desc {
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+
+    .pricing-price {
+      margin-bottom: 2.5rem;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .price-currency {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+      margin-right: 0.15rem;
+    }
+
+    .price-number {
+      font-family: var(--font-display);
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    .price-period {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.4rem;
+      margin-left: 0.25rem;
+    }
+
+    .pricing-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .pricing-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .pricing-list li svg {
+      width: 18px;
+      height: 18px;
+      color: var(--color-primary);
+      flex-shrink: 0;
+    }
+
+    .pricing-card .btn {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    /* RESULTADOS / ANTES E DEPOIS */
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+
+    .result-card {
+      background-color: var(--bg-card);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      transition: all var(--transition-normal);
+    }
+
+    .result-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(34, 197, 94, 0.2);
+    }
+
+    .result-images {
+      display: flex;
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+    }
+
+    .result-img-wrapper {
+      width: 50%;
+      height: 100%;
+      position: relative;
+    }
+
+    .result-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .result-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .compare-label {
+      position: absolute;
+      bottom: 0.75rem;
+      background-color: rgba(10, 10, 10, 0.85);
+      backdrop-filter: blur(5px);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .result-img-wrapper:first-child .compare-label {
+      left: 0.75rem;
+      color: #ef4444; /* red */
+    }
+
+    .result-img-wrapper:last-child .compare-label {
+      right: 0.75rem;
+      color: var(--color-primary); /* green */
+    }
+
+    .result-info {
+      padding: 1.5rem;
+    }
+
+    .result-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .result-duration {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--color-primary);
+      text-transform: uppercase;
+    }
+
+    /* STATS SECTION */
+    .stats-bar {
+      background: linear-gradient(135deg, var(--bg-card) 0%, rgba(10,10,10,0.8) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 24px;
+      padding: 4.5rem 2rem;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3rem;
+      text-align: center;
+    }
+
+    .stat-box h3 {
+      font-family: var(--font-mono);
+      font-size: 3.5rem;
+      color: var(--text-primary);
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-box h3 span {
+      color: var(--color-primary);
+    }
+
+    .stat-box p {
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* DEPOIMENTOS CARROSSEL */
+    .testimonials-container {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testimonials-wrapper {
+      display: flex;
+      transition: transform var(--transition-slow);
+    }
+
+    .testimonial-slide {
+      min-width: 100%;
+      padding: 2rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .stars {
+      color: var(--color-highlight);
+      display: flex;
+      gap: 0.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-quote {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.5;
+      margin-bottom: 2rem;
+      color: #ffffff;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      text-align: left;
+    }
+
+    .author-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--color-primary);
+    }
+
+    .author-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .author-age {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .carousel-controls {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .control-btn {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .control-btn:hover {
+      background-color: var(--color-primary);
+      color: var(--bg-primary);
+      border-color: var(--color-primary);
+    }
+
+    /* GALERIA & LIGHTBOX */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--transition-slow);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 10, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+    }
+
+    .gallery-overlay svg {
+      width: 32px;
+      height: 32px;
+      color: var(--color-primary);
+      transform: scale(0.8);
+      transition: transform var(--transition-normal);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-item:hover .gallery-overlay svg {
+      transform: scale(1);
+    }
+
+    /* LIGHTBOX EMBEDDED POPUP */
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(5, 5, 5, 0.95);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+    }
+
+    .lightbox.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 90%;
+      max-height: 80%;
+    }
+
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.8);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -3rem;
+      right: 0;
+      background: none;
+      border: none;
+      color: #ffffff;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* CALL TO ACTION PRINCIPAL */
+    .cta-banner {
+      background: linear-gradient(135deg, #166534 0%, #030712 100%);
+      border-radius: 24px;
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      padding: 6rem 3rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(circle at 10% 10%, rgba(34,197,94,0.1), transparent 50%),
+                        radial-gradient(circle at 90% 90%, rgba(59,130,246,0.1), transparent 50%);
+      pointer-events: none;
+    }
+
+    .cta-banner-content {
+      position: relative;
+      z-index: 5;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .cta-banner h2 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-banner p {
+      font-size: 1.15rem;
+      margin-bottom: 2.5rem;
+      color: var(--text-secondary);
+    }
+
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    /* FAQ ACCORDION */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .faq-item {
+      background-color: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: border-color var(--transition-fast);
+    }
+
+    .faq-item:hover {
+      border-color: rgba(34, 197, 94, 0.2);
+    }
+
+    .faq-header {
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .faq-header h4 {
+      font-size: 1.1rem;
+      color: var(--text-primary);
+    }
+
+    .faq-icon-arrow {
+      transition: transform var(--transition-normal);
+      color: var(--color-primary);
+    }
+
+    .faq-content {
+      grid-template-rows: 0fr;
+      display: grid;
+      transition: grid-template-rows var(--transition-normal);
+    }
+
+    .faq-content-inner {
+      overflow: hidden;
+    }
+
+    .faq-content-inner p {
+      padding: 0 1.5rem 1.5rem 1.5rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .faq-item.active .faq-icon-arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-item.active .faq-content {
+      grid-template-rows: 1fr;
+    }
+
+    /* CONTATO & FORMULAARIO */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .contact-card {
+      background-color: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-icon {
+      background: rgba(34, 197, 94, 0.1);
+      color: var(--color-primary);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .info-title {
+      font-weight: 700;
+      font-family: var(--font-display);
+      margin-bottom: 0.25rem;
+    }
+
+    .info-desc {
+      font-size: 0.95rem;
+    }
+
+    .contact-form {
+      background-color: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 3rem;
+      border-radius: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+    }
+
+    .form-control {
+      width: 100%;
+      background-color: var(--bg-primary);
+      border: 1.5px solid rgba(255, 255, 255, 0.1);
+      padding: 0.85rem 1.2rem;
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      transition: all var(--transition-fast);
+    }
+
+    .form-control:focus {
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.15);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form .btn {
+      width: 100%;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #050505;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 5rem 0 2rem 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 4rem;
+    }
+
+    .footer-about p {
+      margin-top: 1rem;
+      margin-bottom: 1.5rem;
+      max-width: 320px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .social-icon {
+      background-color: rgba(255, 255, 255, 0.05);
+      color: #ffffff;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition-fast);
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      background-color: var(--color-primary);
+      color: var(--bg-primary);
+      transform: translateY(-3px);
+    }
+
+    .footer-nav h4, .footer-hours h4 {
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+      font-family: var(--font-display);
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color var(--transition-fast);
+      font-size: 0.95rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--color-primary);
+    }
+
+    .footer-hours-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      font-size: 0.95rem;
+    }
+
+    .footer-hours-list li {
+      display: flex;
+      justify-content: space-between;
+      color: var(--text-secondary);
+    }
+
+    .footer-hours-list li span:last-child {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    /* TOAST ALERT SUCCESS */
+    .toast {
+      position: fixed;
+      top: 2rem;
+      right: 2rem;
+      background-color: var(--bg-card);
+      border-left: 4px solid var(--color-primary);
+      box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+      padding: 1.25rem 2rem;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      z-index: 3000;
+      transform: translateX(120%);
+      transition: transform var(--transition-normal);
+    }
+
+    .toast.show {
+      transform: translateX(0);
+    }
+
+    .toast-icon {
+      color: var(--color-primary);
+    }
+
+    .toast-text h5 {
+      font-size: 1rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .toast-text p {
+      font-size: 0.8rem;
+    }
+
+    /* RESPONSIVE DESIGN - MEDIA QUERIES */
+    @media (max-width: 1024px) {
+      .about-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        max-width: 500px;
+        margin: 0 auto;
+      }
+      .pricing-card.premium {
+        transform: scale(1);
+      }
+      .results-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      html {
+        font-size: 15px;
+      }
+      section {
+        padding: 5rem 0;
+      }
+      .menu-toggle {
+        display: flex;
+      }
+      .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 400px;
+        height: 100vh;
+        background-color: rgba(10, 10, 10, 0.98);
+        backdrop-filter: blur(15px);
+        flex-direction: column;
+        justify-content: center;
+        gap: 2.5rem;
+        transition: right var(--transition-normal);
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        z-index: 1000;
+        padding: 2rem;
+      }
+      .nav-links.open {
+        right: 0;
+      }
+      .nav-links li a {
+        font-size: 1.25rem;
+      }
+      .hero-cta-btn {
+        display: none !important;
+      }
+      .hero {
+        padding-top: 120px;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+      .hero p {
+        margin: 0 auto 2.5rem auto;
+      }
+      .hero-buttons {
+        justify-content: center;
+      }
+      .hero-metrics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        padding: 3rem 1.5rem;
+      }
+      .cta-banner {
+        padding: 4rem 1.5rem;
+      }
+      .cta-banner h2 {
+        font-size: 2.25rem;
+      }
+      .testimonial-quote {
+        font-size: 1.15rem;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+      }
+      header.sticky .hero-cta-btn-header {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+      .about-cards {
+        grid-template-columns: 1fr;
+      }
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-bar {
+        grid-template-columns: 1fr;
+      }
+      .contact-form {
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/5511999999999?text=Olá! Gostaria de saber mais sobre os treinos da Fit Performance." target="_blank" class="whatsapp-float" id="whatsapp-float-btn" rel="noreferrer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+  </a>
+
+  <!-- FLOATING GO TOP -->
+  <div class="gotop-float" id="btn-gotop">
+    <i data-lucide="arrow-up" style="width: 20px; height: 20px;"></i>
+  </div>
+
+  <!-- TOAST ALERT -->
+  <div class="toast" id="submit-toast">
+    <div class="toast-icon">
+      <i data-lucide="circle-check-big" style="width: 24px; height: 24px;"></i>
+    </div>
+    <div class="toast-text">
+      <h5>Formulário Enviado!</h5>
+      <p>Redirecionando você para o WhatsApp em instantes...</p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#welcome" class="logo">
+        <span>💪</span> Fit Performance
+      </a>
+      
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links-container">
+        <li><a href="#welcome">Início</a></li>
+        <li><a href="#features">Sobre</a></li>
+        <li><a href="#packages">Planos</a></li>
+        <li><a href="#outcomes">Resultados</a></li>
+        <li><a href="#testimonials">Depoimentos</a></li>
+        <li><a href="#contact">Contato</a></li>
+        <li class="hero-cta-btn-header"><a href="https://wa.me/5511999999999?text=Quero começar a treinar!" target="_blank" class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.85rem;" rel="noreferrer">🔥 Começar Agora</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="welcome">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <i data-lucide="zap" style="width: 14px; height: 14px; fill: var(--color-primary);"></i> Foco total em resultados
+        </div>
+        <h1>
+          Transforme Seu Corpo e Alcance Sua <span>Melhor Versão</span>
+        </h1>
+        <p>
+          Treinos personalizados focados nos seus objetivos individuais, suporte profissional contínuo de alto nível e metas reais focadas em saúde, estética e máxima performance física.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#packages" class="btn btn-primary">
+            🔥 Começar Agora <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
+          </a>
+          <a href="https://wa.me/5511999999999?text=Olá, quero saber mais sobre as aulas personalizadas" target="_blank" class="btn btn-secondary" rel="noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>📱 Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-number text-glow" data-target="500">+0</span>
+            <span class="metric-label">Alunos Ativos</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-number text-glow" data-target="1000">+0kg</span>
+            <span class="metric-label">Perdidos</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-number text-glow" data-target="95">0%</span>
+            <span class="metric-label">Satisfação</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-number text-glow" data-target="100">0%</span>
+            <span class="metric-label">Acompanhamento</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOS / FEATURES -->
+  <section id="features" class="reveal bg-gradient-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Por Que Escolher a Fit Performance?</span>
+        <h2 class="section-title">Nossa Metodologia É Focada Na Sua Evolução</h2>
+      </div>
+
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-lucide="dumbbell" style="width: 24px; height: 24px;"></i>
+          </div>
+          <h3>Treinos Personalizados</h3>
+          <p>Seus planos de exercícios são desenhados sob medida para o seu nível físico atual, biotipo e ritmo de evolução.</p>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-lucide="users" style="width: 24px; height: 24px;"></i>
+          </div>
+          <h3>Suporte Profissional</h3>
+          <p>Conte com mentor especializado focado em te guiar no posicionamento correto, prevenção de lesões e motivação constante.</p>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-lucide="trending-up" style="width: 24px; height: 24px;"></i>
+          </div>
+          <h3>Resultados Reais</h3>
+          <p>Processo de feedback e planejamento estruturado para atingir redução de gordura corporal de maneira consistente e duradoura.</p>
+        </div>
+
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-lucide="cpu" style="width: 24px; height: 24px;"></i>
+          </div>
+          <h3>Metodologia Moderna</h3>
+          <p>Combinação avançada de treinamento resistido intensivo e nutrição esportiva baseada em métricas precisas cientificamente testadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section id="packages" class="reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Tabelas de Preços</span>
+        <h2 class="section-title">Escolha Seu Plano de Performance</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- PLANO STARTER -->
+        <div class="pricing-card">
+          <h3>Plano Starter</h3>
+          <p class="pricing-desc">Para quem está iniciando sua jornada fitness com consistência.</p>
+          
+          <div class="pricing-price">
+            <span class="price-currency">R$</span>
+            <span class="price-number">99</span>
+            <span class="price-period">/mês</span>
+          </div>
+
+          <ul class="pricing-list">
+            <li><i data-lucide="check"></i> Avaliação Inicial Simples</li>
+            <li><i data-lucide="check"></i> Ficha de Treino Geral</li>
+            <li><i data-lucide="check"></i> Suporte por e-mail de segunda a sexta</li>
+            <li><i data-lucide="check"></i> Acesso à comunidade local</li>
+          </ul>
+
+          <a href="https://wa.me/5511999999999?text=Quero o Plano Starter" target="_blank" class="btn btn-secondary" rel="noreferrer">Quero Este Plano</a>
+        </div>
+
+        <!-- PLANO PERFORMANCE -->
+        <div class="pricing-card premium">
+          <span class="pricing-badge">Mais Popular</span>
+          <h3>Plano Performance</h3>
+          <p class="pricing-desc">Acelere seus resultados com acompanhamento ativo e planos sob medida.</p>
+          
+          <div class="pricing-price">
+            <span class="price-currency">R$</span>
+            <span class="price-number">149</span>
+            <span class="price-period">/mês</span>
+          </div>
+
+          <ul class="pricing-list">
+            <li><i data-lucide="check"></i> Avaliação Corporal Completa</li>
+            <li><i data-lucide="check"></i> Treino Altamente Personalizado</li>
+            <li><i data-lucide="check"></i> Acompanhamento e Suporte Ativo</li>
+            <li><i data-lucide="check"></i> Ajustes e feedbacks mensais</li>
+            <li><i data-lucide="check"></i> Suporte profissional via WhatsApp</li>
+          </ul>
+
+          <a href="https://wa.me/5511999999999?text=Quero o Plano Performance" target="_blank" class="btn btn-primary" rel="noreferrer">Começar Performance</a>
+        </div>
+
+        <!-- PLANO ELITE -->
+        <div class="pricing-card" style="border: 1px solid rgba(59, 130, 246, 0.4);">
+          <div class="pricing-badge" style="background: linear-gradient(135deg, var(--color-secondary), #1d4ed8);">Premium</div>
+          <h3>Plano Elite</h3>
+          <p class="pricing-desc">O pacote definitivo com consultoria de alto rendimento.</p>
+          
+          <div class="pricing-price">
+            <span class="price-currency">R$</span>
+            <span class="price-number">249</span>
+            <span class="price-period">/mês</span>
+          </div>
+
+          <ul class="pricing-list">
+            <li><i data-lucide="check"></i> Consultoria Premium Individual</li>
+            <li><i data-lucide="check"></i> Treino Avançado de Alto Rendimento</li>
+            <li><i data-lucide="check"></i> Acompanhamento Nutricional Esportivo</li>
+            <li><i data-lucide="check"></i> Suporte Prioritário 24/7</li>
+            <li><i data-lucide="check"></i> Sessões presenciais periódicas</li>
+          </ul>
+
+          <a href="https://wa.me/5511999999999?text=Quero o Plano Elite" target="_blank" class="btn btn-outline" rel="noreferrer">Conquistar Vaga Elite</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS / ANTES E DEPOIS -->
+  <section id="outcomes" class="reveal bg-gradient-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Histórias de Sucesso</span>
+        <h2 class="section-title">Resultados Reais dos Nossos Alunos</h2>
+      </div>
+
+      <div class="results-grid">
+        <!-- CARD JOAO -->
+        <div class="result-card">
+          <div class="results-images">
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop" alt="João Antes">
+              <span class="compare-label">Antes</span>
+            </div>
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" alt="João Depois">
+              <span class="compare-label">Depois</span>
+            </div>
+          </div>
+          <div class="result-info">
+            <h4 class="result-name">João Silva</h4>
+            <span class="result-duration"><i data-lucide="calendar" style="width: 12px; height: 12px; display: inline; vertical-align: middle; margin-right: 4px;"></i>Evolução de 6 Meses</span>
+          </div>
+        </div>
+
+        <!-- CARD MARIANA -->
+        <div class="result-card">
+          <div class="results-images">
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop" alt="Mariana Antes">
+              <span class="compare-label">Antes</span>
+            </div>
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop" alt="Mariana Depois">
+              <span class="compare-label">Depois</span>
+            </div>
+          </div>
+          <div class="result-info">
+            <h4 class="result-name">Mariana Souza</h4>
+            <span class="result-duration"><i data-lucide="calendar" style="width: 12px; height: 12px; display: inline; vertical-align: middle; margin-right: 4px;"></i>Evolução de 4 Meses</span>
+          </div>
+        </div>
+
+        <!-- CARD CARLOS -->
+        <div class="result-card">
+          <div class="results-images">
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=400&auto=format&fit=crop" alt="Carlos Antes">
+              <span class="compare-label">Antes</span>
+            </div>
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=400&auto=format&fit=crop" alt="Carlos Depois">
+              <span class="compare-label">Depois</span>
+            </div>
+          </div>
+          <div class="result-info">
+            <h4 class="result-name">Carlos Eduardo</h4>
+            <span class="result-duration"><i data-lucide="calendar" style="width: 12px; height: 12px; display: inline; vertical-align: middle; margin-right: 4px;"></i>Evolução de 8 Meses</span>
+          </div>
+        </div>
+
+        <!-- CARD FERNANDA -->
+        <div class="result-card">
+          <div class="results-images">
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop" alt="Fernanda Antes">
+              <span class="compare-label">Antes</span>
+            </div>
+            <div class="result-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=400&auto=format&fit=crop" alt="Fernanda Depois">
+              <span class="compare-label">Depois</span>
+            </div>
+          </div>
+          <div class="result-info">
+            <h4 class="result-name">Fernanda Lemos</h4>
+            <span class="result-duration"><i data-lucide="calendar" style="width: 12px; height: 12px; display: inline; vertical-align: middle; margin-right: 4px;"></i>Evolução de 5 Meses</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS / ESTATISTICAS -->
+  <section class="reveal" style="background-color: var(--bg-secondary); padding: 6rem 0;">
+    <div class="container">
+      <div class="stats-bar">
+        <div class="stat-box">
+          <h3 class="counter" data-target="500">0</h3>
+          <p>Alunos Transformados</p>
+        </div>
+        <div class="stat-box">
+          <h3 class="counter" data-target="1000">0</h3>
+          <p>kg Perdidos</p>
+        </div>
+        <div class="stat-box">
+          <h3 class="counter" data-target="5">0</h3>
+          <p>Anos de Experiência</p>
+        </div>
+        <div class="stat-box">
+          <h3><span class="counter" data-target="98">0</span>%</h3>
+          <p>Avaliações Positivas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS CARROSSEL -->
+  <section id="testimonials" class="reveal bg-gradient-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Depoimentos</span>
+        <h2 class="section-title">O Que Nossos Alunos Dizem</h2>
+      </div>
+
+      <div class="testimonials-container">
+        <div class="testimonials-wrapper" id="testimonials-slider">
+          
+          <!-- SLIDE 1 -->
+          <div class="testimonial-slide">
+            <div class="stars">
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Consegui perder 15kg em poucos meses com os treinos da Fit Performance. Atendimento fantástico e super atencioso às minhas limitações."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Roberto">
+              <div>
+                <h4 class="author-name">Cláudia Santana</h4>
+                <p class="author-age">34 anos • Arquiteta</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 2 -->
+          <div class="testimonial-slide">
+            <div class="stars">
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Treinos dinâmicos e extremamente focados na minha rotina corporativa. Sinto-me com muito mais energia para os negócios, fôlego e disposição diária!"
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Lucas">
+              <div>
+                <h4 class="author-name">Roberto Azevedo</h4>
+                <p class="author-age">41 anos • Diretor Financeiro</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 3 -->
+          <div class="testimonial-slide">
+            <div class="stars">
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Fiquei surpresa com o nível de profissionalismo e metodologia moderna. Os treinos se adaptam perfeitamente ao meu objetivo estético e os ganhos são visíveis."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Camila">
+              <div>
+                <h4 class="author-name">Camila Vasconcelos</h4>
+                <p class="author-age">27 anos • Engenheira</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 4 -->
+          <div class="testimonial-slide">
+            <div class="stars">
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+              <i data-lucide="star" style="width: 20px; height: 20px; fill: currentColor;"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Para um atleta amador de fisiculturismo ou alguém querendo obter disciplina extrema, esta equipe resolve tudo. Recomendo fortemente a metodologia Elite!"
+            </p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=150&auto=format&fit=crop" class="author-img" alt="Natalia">
+              <div>
+                <h4 class="author-name">Bruno Medeiros</h4>
+                <p class="author-age">32 anos • Advogado</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CAROUSEL CONTROL -->
+        <div class="carousel-controls">
+          <button class="control-btn" id="prev-btn" aria-label="Anterior">
+            <i data-lucide="chevron-left" style="width: 20px; height: 20px;"></i>
+          </button>
+          <button class="control-btn" id="next-btn" aria-label="Próximo">
+            <i data-lucide="chevron-right" style="width: 20px; height: 20px;"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA / LIGHTBOX -->
+  <section class="reveal bg-gradient-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Nossa Estrutura</span>
+        <h2 class="section-title">Treinos e Instalações Premium</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Equipamentos Premium">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1571731979149-75be89323756?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1571731979149-75be89323756?q=80&w=600&auto=format&fit=crop" alt="Pesos Livres">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=600&auto=format&fit=crop" alt="Área de Musculação">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=600&auto=format&fit=crop" alt="Acompanhamento Individual">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop" alt="Treino Focado">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1605296867304-46d5465a25f1?q=80&w=1200&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1605296867304-46d5465a25f1?q=80&w=600&auto=format&fit=crop" alt="Espaço CrossFit">
+          <div class="gallery-overlay">
+            <i data-lucide="maximize2"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX CONTAINER popup -->
+  <div class="lightbox" id="lightbox-container">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close-btn">&times; Fechar</button>
+      <img src="" id="lightbox-img" alt="Visualização em tamanho grande">
+    </div>
+  </div>
+
+  <!-- CTA PRINCIPAL -->
+  <section class="reveal container">
+    <div class="cta-banner">
+      <div class="cta-banner-content">
+        <h2>Pronto Para Transformar Seu Corpo?</h2>
+        <p>Comece hoje mesmo a alcançar os resultados que você sempre planejou. Nossos treinadores estão prontos para desenhar o mapa exato do seu sucesso físico.</p>
+        <div class="cta-buttons">
+          <a href="#welcome" class="btn btn-primary btn-glow">🔥 Quero Começar</a>
+          <a href="https://wa.me/5511999999999?text=Olá, quero iniciar hoje mesmo na Fit Performance" target="_blank" class="btn btn-secondary" rel="noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACORDEAO -->
+  <section id="faq" class="reveal bg-gradient-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Dúvidas Frequentes</span>
+        <h2 class="section-title">Perguntas Respondidas</h2>
+      </div>
+
+      <div class="faq-container">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Quanto custa?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>Nossos planos mensais variam de R$99 a R$249 por mês, dependendo do nível de acompanhamento individual que você deseja receber (Starter, Performance ou Elite). Não cobramos taxa de cancelamento abusiva.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Os treinos são personalizados?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>Sim, todos os planos Performance e Elite incluem treinos 100% sob medida elaborados com exclusividade, considerando seus exames, objetivos estéticos, postura, flexibilidade e nível de experiência.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Existe acompanhamento profissional contínuo?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>No Plano Performance e Elite, o feedback é dinâmico. Você tem acompanhamento direto de seu treinador via WhatsApp para tirar dúvidas de postura, intensidade de carga e evolução nutricional semanalmente.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Posso cancelar quando quiser?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>Sim. Nossos pacotes de assinatura mensal são simples e transparentes. Você pode solicitar a não-renovação de qualquer plano contratado diretamente em nossa recepção ou via suporte sem dificuldades adicionais.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Os treinos servem para iniciantes?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>Com certeza. Cerca de 60% de nossos alunos ativos começaram totalmente do zero. Nossos treinadores dão ênfase máxima à perfeita condução mecânica de movimento para o iniciante sentir-se seguro e integrado.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Quanto tempo leva para ter resultados?</h4>
+            <i data-lucide="chevron-down" class="faq-icon-arrow"></i>
+          </div>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              <p>Muitos alunos relatam aumento na disposição física, sono de alta qualidade e foco intelectual logo na primeira semana de musculação. Ganhos de definição estética nítidos costumam aparecer no primeiro planejamento de 4 a 6 semanas.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO & FORMULARIO -->
+  <section id="contact" class="reveal" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Fale Conosco</span>
+        <h2 class="section-title">Estamos Prontos Para Agendar Seu Treino</h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- INFO -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <h4 class="info-title">Endereço</h4>
+                <p class="info-desc">Av. Paulista, 1500 - Bela Vista, São Paulo - SP, 01311-200</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <h4 class="info-title">WhatsApp</h4>
+                <p class="info-desc">+55 (11) 99999-9999</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div>
+                <h4 class="info-title">E-mail de Suporte</h4>
+                <p class="info-desc">contato@fitperformance.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <i data-lucide="clock"></i>
+              </div>
+              <div>
+                <h4 class="info-title">Horário de Atendimento</h4>
+                <p class="info-desc">Seg a Sex: 06:00 às 23:00<br>Sábados: 08:00 às 18:00<br>Domingos: 09:00 às 14:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORMULAARIO -->
+        <div class="contact-form">
+          <form id="contact-form-action" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label class="form-label" for="form-name">Seu Nome *</label>
+              <input type="text" id="form-name" class="form-control" placeholder="Ex: João da Silva" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-phone">Seu WhastApp com DDD *</label>
+              <input type="tel" id="form-phone" class="form-control" placeholder="Ex: 11999999999" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-goal">Principal Objetivo de Saúde *</label>
+              <select id="form-goal" class="form-control" required style="background-color: var(--bg-primary);">
+                <option value="" disabled selected>Selecione um...</option>
+                <option value="Emagrecimento / Redução Corporal">Emagrecimento / Redução Corporal</option>
+                <option value="Hipertrofia / Ganho de Massa">Hipertrofia / Ganho de Massa</option>
+                <option value="Definição Física Total">Definição Física Total</option>
+                <option value="Condicionamento & Performance">Condicionamento & Performance</option>
+                <option value="Melhoria de Saúde Geral & Postura">Melhoria de Saúde Geral & Postura</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="form-message">Mensagem Personalizada</label>
+              <textarea id="form-message" class="form-control" placeholder="Fale um pouco sobre seu ritmo atual ou dúvidas..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Quero Transformar Meu Corpo <i data-lucide="arrow-right" style="width: 18px; height: 18px;"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a href="#welcome" class="logo" style="margin-bottom: 1.5rem;">
+          <span>💪</span> Fit Performance
+        </a>
+        <p>Transformando vidas através da saúde integral, disciplina atlética e performance de alto rendimento físico.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" class="social-icon" rel="noreferrer"><i data-lucide="instagram" style="width: 20px; height: 20px;"></i></a>
+          <a href="https://facebook.com" target="_blank" class="social-icon" rel="noreferrer"><i data-lucide="facebook" style="width: 20px; height: 20px;"></i></a>
+          <a href="https://youtube.com" target="_blank" class="social-icon" rel="noreferrer"><i data-lucide="youtube" style="width: 20px; height: 20px;"></i></a>
+          <a href="https://wa.me/5511999999999" target="_blank" class="social-icon" rel="noreferrer"><i data-lucide="message-circle" style="width: 20px; height: 20px;"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Links Rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="#welcome">Início</a></li>
+          <li><a href="#features">Sobre Nós</a></li>
+          <li><a href="#packages">Nossos Planos</a></li>
+          <li><a href="#outcomes">Resultados Reais</a></li>
+          <li><a href="#testimonials">O Que Dizem Alunos</a></li>
+          <li><a href="#faq">Dúvidas Frequentes</a></li>
+          <li><a href="#contact">Fale Conosco</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h4>Funcionamento</h4>
+        <ul class="footer-hours-list">
+          <li><span>Segunda a Sexta</span> <span>06:00 - 23:00</span></li>
+          <li><span>Sábados</span> <span>08:00 - 18:00</span></li>
+          <li><span>Domingos</span> <span>09:00 - 14:00</span></li>
+          <li><span>Feriados Nacionais</span> <span>09:00 - 13:00</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Fit Performance. Todos os direitos reservados.</p>
+      <p id="local-time-tracker" style="font-family: var(--font-mono); font-size: 0.8rem;"></p>
+    </div>
+  </footer>
+
+  <!-- MAIN SCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      // Initialize Lucide icons
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+
+      // 1. DYNAMIC HEADER TRANSPARENCY ON SCROLL
+      const header = document.getElementById("main-header");
+      window.addEventListener("scroll", function() {
+        if (window.scrollY > 50) {
+          header.classList.add("sticky");
+        } else {
+          header.classList.remove("sticky");
+        }
+      });
+
+      // 2. MOBILE HAMBURGER MENU TOGGLE
+      const menuBtn = document.getElementById("menu-toggle-btn");
+      const navLinks = document.getElementById("nav-links-container");
+      
+      menuBtn.addEventListener("click", function() {
+        menuBtn.classList.toggle("open");
+        navLinks.classList.toggle("open");
+      });
+
+      // Close menu when a link is clicked
+      navLinks.querySelectorAll("li a").forEach(link => {
+        link.addEventListener("click", function() {
+          menuBtn.classList.remove("open");
+          navLinks.classList.remove("open");
+        });
+      });
+
+      // 3. SMOOTH SCROLL FOR INTERNAL LINKS
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const headerHeight = header.offsetHeight || 80;
+            const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - headerHeight;
+            
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // 4. ANIMATED COUNTERS FOR METRICS & STATS
+      const counters = document.querySelectorAll('.counter, .metric-number');
+      const counterSpeed = 30; // lower is faster
+
+      const animateCounter = (counter) => {
+        const target = +counter.getAttribute('data-target');
+        let count = 0;
+        const stringTarget = counter.getAttribute('data-target');
+        
+        // Handle pre-filled plus symbols or text suffix on Hero Metrics
+        const isPlus = counter.textContent.includes('+');
+        const isKg = counter.textContent.includes('kg');
+        const isPercent = counter.textContent.includes('%');
+
+        const increment = Math.ceil(target / counterSpeed);
+        
+        const updateCount = () => {
+          count += increment;
+          if (count < target) {
+            if (isPlus) {
+              counter.textContent = `+${count}`;
+            } else if (isKg) {
+              counter.textContent = `+${count}kg`;
+            } else if (isPercent && counter.parentElement.classList.contains('metric-card')) {
+              counter.textContent = `${count}%`;
+            } else {
+              counter.textContent = count;
+            }
+            setTimeout(updateCount, 40);
+          } else {
+            if (isPlus) {
+              counter.textContent = `+${target}`;
+            } else if (isKg) {
+              counter.textContent = `+${target}kg`;
+            } else if (isPercent && counter.parentElement.classList.contains('metric-card')) {
+              counter.textContent = `${target}%`;
+            } else {
+              counter.textContent = target;
+            }
+          }
+        };
+        updateCount();
+      };
+
+      // Intersection Observer for Counters
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px"
+      };
+
+      const counterObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      counters.forEach(counter => {
+        counterObserver.observe(counter);
+      });
+
+      // 5. REVEAL SECTIONS ON SCROLL (Intersection Observer)
+      const revels = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+      });
+
+      revels.forEach(sec => {
+        revealObserver.observe(sec);
+      });
+
+      // 6. DEPOIMENTOS SLIDER CARROSSEL (AUTOMÁTICO E COM BACK/FORWARD)
+      const testimonialSlider = document.getElementById("testimonials-slider");
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const slides = document.querySelectorAll(".testimonial-slide");
+      let currentSlide = 0;
+      let sliderInterval;
+
+      const updateSlider = () => {
+        testimonialSlider.style.transform = `translateX(-${currentSlide * 100}%)`;
+      };
+
+      const handleNextSlide = () => {
+        currentSlide = (currentSlide + 1) % slides.length;
+        updateSlider();
+      };
+
+      const handlePrevSlide = () => {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        updateSlider();
+      };
+
+      // Reset auto-slide
+      const startAutoSlide = () => {
+        clearInterval(sliderInterval);
+        sliderInterval = setInterval(handleNextSlide, 6000); // 6 seconds
+      };
+
+      if (nextBtn && prevBtn && testimonialSlider) {
+        nextBtn.addEventListener("click", function() {
+          handleNextSlide();
+          startAutoSlide();
+        });
+
+        prevBtn.addEventListener("click", function() {
+          handlePrevSlide();
+          startAutoSlide();
+        });
+
+        startAutoSlide();
+      }
+
+      // 7. FAQ ACORDEÃO (COLLAPSIBLE GRID TEMPLATE HEIGHTS)
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach(item => {
+        const headerFaq = item.querySelector(".faq-header");
+        headerFaq.addEventListener("click", function() {
+          const isActive = item.classList.contains("active");
+          
+          // Collapse other active FAQs
+          faqItems.forEach(f => f.classList.remove("active"));
+          
+          if (!isActive) {
+            item.classList.add("active");
+          }
+        });
+      });
+
+      // 8. GALERIA LIGHTBOX INTEGRADA
+      const galleryItems = document.querySelectorAll(".gallery-item");
+      const lightbox = document.getElementById("lightbox-container");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxClose = document.getElementById("lightbox-close-btn");
+
+      galleryItems.forEach(item => {
+        item.addEventListener("click", function() {
+          const fullSrc = this.getAttribute("data-src");
+          if (fullSrc) {
+            lightboxImg.setAttribute("src", fullSrc);
+            lightbox.classList.add("active");
+            document.body.style.overflow = "hidden"; // Prevent background scroll
+          }
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.remove("active");
+        document.body.style.overflow = ""; // Restore background scroll
+      };
+
+      if (lightboxClose && lightbox) {
+        lightboxClose.addEventListener("click", closeLightbox);
+        lightbox.addEventListener("click", function(e) {
+          if (e.target === lightbox) {
+            closeLightbox();
+          }
+        });
+      }
+
+      // Close lightbox on Escape key
+      document.addEventListener("keydown", function(e) {
+        if (e.key === "Escape" && lightbox.classList.contains("active")) {
+          closeLightbox();
+        }
+      });
+
+      // 9. BACK TO TOP BUTTON DETECT SCROLL
+      const btnGoTop = document.getElementById("btn-gotop");
+      window.addEventListener("scroll", function() {
+        if (window.scrollY > 600) {
+          btnGoTop.classList.add("show");
+        } else {
+          btnGoTop.classList.remove("show");
+        }
+      });
+
+      if (btnGoTop) {
+        btnGoTop.addEventListener("click", function() {
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+          });
+        });
+      }
+
+      // 10. REALTIME TIME ZONE FIELD AT FOOTER (Aesthetic clock)
+      const localTimeTracker = document.getElementById("local-time-tracker");
+      if (localTimeTracker) {
+        const updateLocalTime = () => {
+          const options = { timeZone: 'America/Sao_Paulo', hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit', year: 'numeric', month: '2-digit', day: '2-digit' };
+          const brasilTime = new Intl.DateTimeFormat('pt-BR', options).format(new Date());
+          localTimeTracker.innerHTML = `<span style="color:var(--color-primary)">●</span> Horário Operacional Local (SP): ${brasilTime}`;
+        };
+        updateLocalTime();
+        setInterval(updateLocalTime, 1000);
+      }
+    });
+
+    // 11. CONTACT FORM HANDLE AND CONVERSION TRIGGER REDIRECT TO WHATSAPP
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById("form-name").value;
+      const phone = document.getElementById("form-phone").value;
+      const goal = document.getElementById("form-goal").value;
+      const message = document.getElementById("form-message").value;
+
+      // Show high converting visual toast
+      const toast = document.getElementById("submit-toast");
+      toast.classList.add("show");
+
+      // Custom building WhatsApp direct conversion message
+      // Formatting the text variables elegantly for immediate response
+      const whatsappText = `Olá! Me chamo *${name}* (%2B${phone}) e gostaria de iniciar minha transformação.%0A%0A*Meu Objetivo:* ${goal}%0A*Minha Rotina / Dúvida:* ${message || "Nenhuma informada"}`;
+      const apiUri = `https://wa.me/5511999999999?text=${whatsappText}`;
+
+      // Redirect after 2.5 seconds allowing student to appreciate complete interactive toast
+      setTimeout(function() {
+        toast.classList.remove("show");
+        window.open(apiUri, "_blank");
+      }, 2500);
+    }
+  </script>
+</body>
+</html>

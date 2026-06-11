@@ -1,0 +1,6 @@
+{
+  "name": "Fit Performance",
+  "description": "Site moderno, interativo e responsivo para a academia e personal trainer Fit Performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
